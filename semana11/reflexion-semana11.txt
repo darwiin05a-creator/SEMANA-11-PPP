@@ -1,0 +1,8 @@
+Una plataforma tecnológica que promueve la participación ciudadana necesita una base de datos 
+para almacenar y organizar la información de manera segura. La autenticación de usuarios permite 
+controlar quién puede acceder a determinadas funciones y protege la información de la comunidad. 
+Además, implementar medidas de seguridad ayuda a prevenir accesos no autorizados y el uso indebido 
+de los datos. La protección de la información fortalece la confianza de los ciudadanos y favorece 
+la transparencia en los procesos. También facilita el seguimiento de las iniciativas y la toma de 
+decisiones basadas en información confiable. En conjunto, estos elementos permiten desarrollar una 
+plataforma más segura, eficiente y orientada al beneficio de la comunidad.
